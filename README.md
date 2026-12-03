@@ -1,7 +1,4 @@
 
-cd D:\full-adder-educational-kit
-
-$readme = @'
 <h1 align="center">➕ Full Adder</h1>
 
 <p align="center">
@@ -70,9 +67,7 @@ one-bit full adder circuit using a custom PCB.
   <strong>Nguyen Minh Thanh</strong><br>
   Electronics & Telecommunications Engineering
 </p>
-'@
 
-[System.IO.File]::WriteAllText(
     (Join-Path (Get-Location).Path "README.md"),
     $readme,
     (New-Object System.Text.UTF8Encoding($false))
