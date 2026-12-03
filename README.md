@@ -68,7 +68,3 @@ one-bit full adder circuit using a custom PCB.
   Electronics & Telecommunications Engineering
 </p>
 
-    (Join-Path (Get-Location).Path "README.md"),
-    $readme,
-    (New-Object System.Text.UTF8Encoding($false))
-)
